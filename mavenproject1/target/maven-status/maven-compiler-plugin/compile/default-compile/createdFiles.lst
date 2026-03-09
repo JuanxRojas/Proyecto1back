@@ -1,0 +1,11 @@
+com\mycompany\mavenproject1\svEditarUsuario.class
+persistencia\claseUsuarioJpaController.class
+logica\claseUsuario.class
+persistencia\controladoraPersistencia.class
+com\mycompany\mavenproject1\svUsuarios.class
+logica\controladora.class
+persistencia\exceptions\NonexistentEntityException.class
+logica\claseUsuario_.class
+persistencia\exceptions\PreexistingEntityException.class
+persistencia\exceptions\IllegalOrphanException.class
+com\mycompany\mavenproject1\svEliminarUsuario.class

@@ -1,0 +1,98 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#000000;
+    background-image:
+        linear-gradient(rgba(255,0,0,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,0,0,0.1) 1px, transparent 1px);
+    background-size:40px 40px;
+    color:white;
+}
+
+.clientes-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:40px 0px;
+}
+
+.clientes-container{
+    width:900px;
+}
+
+/* tarjeta base de datos */
+
+.database-card{
+    background:#050505;
+    border-radius:15px;
+    border:1px solid rgba(255,0,0,0.4);
+    overflow:hidden;
+}
+
+/* header */
+
+.database-header{
+    padding:20px;
+    border-bottom:1px solid rgba(255,0,0,0.3);
+}
+
+.database-title{
+    color:#ff3b3b;
+    letter-spacing:2px;
+}
+
+/* tabla */
+
+.database-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.database-table thead{
+    background:linear-gradient(90deg,#330000,#0a0a0a);
+}
+
+.database-table th{
+    text-align:left;
+    padding:14px;
+    font-size:12px;
+    color:#ff6b6b;
+}
+
+.database-table td{
+    padding:14px;
+    border-top:1px solid rgba(255,0,0,0.1);
+}
+
+.database-table tr:hover{
+    background:rgba(255,0,0,0.05);
+}
+
+/* acciones */
+
+.acciones{
+    display:flex;
+    gap:10px;
+}
+
+.btn-editar{
+    background:none;
+    border:none;
+    color:#ff3b3b;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn-eliminar{
+    background:none;
+    border:none;
+    color:#ff3b3b;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.btn-editar:hover,
+.btn-eliminar:hover{
+    color:white;
+    text-shadow:0 0 10px red;
+}
